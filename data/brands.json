@@ -1,0 +1,21 @@
+{
+  "_note": "All brands are made up for testing. 'domain' is the brand's official email/web domain.",
+  "brands": [
+    {"name": "Kinetic Bloom", "domain": "kineticbloom.com", "niche": "activewear"},
+    {"name": "Halo Fuel", "domain": "halofuel.co", "niche": "supplements"},
+    {"name": "Driftwell", "domain": "driftwell.com", "niche": "sleep & wellness"},
+    {"name": "Lumen Skin", "domain": "lumenskin.com", "niche": "skincare"},
+    {"name": "Ironclad Nutrition", "domain": "ironcladnutrition.com", "niche": "supplements"},
+    {"name": "Peakform Apparel", "domain": "peakformapparel.com", "niche": "activewear"},
+    {"name": "Sora Hydration", "domain": "sorahydrate.com", "niche": "beverage"},
+    {"name": "Velvet Root", "domain": "velvetroot.com", "niche": "beauty"},
+    {"name": "Northbound Outdoors", "domain": "northboundoutdoors.com", "niche": "lifestyle"},
+    {"name": "Pulse Pilates", "domain": "pulsepilates.app", "niche": "fitness app"},
+    {"name": "Glowmint", "domain": "glowmint.co", "niche": "oral care"},
+    {"name": "Tidal Threads", "domain": "tidalthreads.com", "niche": "fashion"}
+  ],
+  "agencies": [
+    {"name": "Brightline Media", "domain": "brightlinemedia.com"},
+    {"name": "Cobalt Creator Partners", "domain": "cobaltcp.com"}
+  ]
+}

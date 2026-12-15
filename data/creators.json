@@ -1,0 +1,50 @@
+{
+  "_note": "Made-up creator roster. Rates are each creator's minimum per deliverable in USD.",
+  "creators": [
+    {
+      "handle": "@mayamoves",
+      "name": "Maya",
+      "niche": "fitness",
+      "followers": 140000,
+      "rate_card": {"instagram_reel": 1800, "instagram_story": 300, "instagram_post": 1200, "tiktok_video": 1500, "youtube_video": 3000, "ugc_video": 600},
+      "usage_included_days": 30,
+      "no_go_categories": ["alcohol", "gambling"]
+    },
+    {
+      "handle": "@lenaglows",
+      "name": "Lena",
+      "niche": "beauty",
+      "followers": 62000,
+      "rate_card": {"instagram_reel": 1100, "instagram_story": 200, "instagram_post": 800, "tiktok_video": 900, "youtube_video": 2000, "ugc_video": 450},
+      "usage_included_days": 30,
+      "no_go_categories": ["diet pills"]
+    },
+    {
+      "handle": "@coachdre",
+      "name": "Dre",
+      "niche": "fitness",
+      "followers": 410000,
+      "rate_card": {"instagram_reel": 4000, "instagram_story": 700, "instagram_post": 2800, "tiktok_video": 3500, "youtube_video": 6000, "ugc_video": 1200},
+      "usage_included_days": 30,
+      "no_go_categories": ["gambling"]
+    },
+    {
+      "handle": "@sunnytrails",
+      "name": "Sunny",
+      "niche": "lifestyle",
+      "followers": 48000,
+      "rate_card": {"instagram_reel": 900, "instagram_story": 150, "instagram_post": 650, "tiktok_video": 800, "youtube_video": 1600, "ugc_video": 400},
+      "usage_included_days": 30,
+      "no_go_categories": []
+    },
+    {
+      "handle": "@priyastyle",
+      "name": "Priya",
+      "niche": "fashion",
+      "followers": 225000,
+      "rate_card": {"instagram_reel": 2600, "instagram_story": 450, "instagram_post": 1900, "tiktok_video": 2200, "youtube_video": 4200, "ugc_video": 800},
+      "usage_included_days": 30,
+      "no_go_categories": ["fast fashion"]
+    }
+  ]
+}
